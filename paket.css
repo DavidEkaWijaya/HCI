@@ -1,0 +1,266 @@
+/* --- CSS Dasar & Navbar (Sama dengan Home Page) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fbff;
+}
+
+header {
+    background-color: #003d79;
+    padding: 15px 10%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #cbdcf0;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.nav-links a.active {
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-login {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-register {
+    border: 2px solid white;
+    color: white;
+    padding: 6px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* --- Package Section Styling --- */
+.package-section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.sub-title {
+    color: #00bfff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+}
+
+.main-title {
+    color: #333;
+    font-size: 3rem;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+.package-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Base Card Style */
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    width: 320px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    border: 1px solid #e0f2ff;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-blue {
+    background-color: #BEDBFF; /* Warna biru muda sesuai gambar */
+}
+
+/* Featured Card (Tengah) */
+.featured {
+    border: 3px solid #00bfff;
+    transform: scale(1.05);
+    z-index: 2;
+    background-color: #f1f9ff;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    color: #00bfff;
+}
+
+.card-header h2 {
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.included-text {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.features {
+    list-style: none;
+    margin-bottom: 30px;
+    min-height: 200px;
+}
+
+.features li {
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    color: #444;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.features li i {
+    color: #333; /* Ikon check */
+}
+
+.price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+    border-top: 1px dashed #bbb;
+    padding-top: 20px;
+    margin-bottom: 20px;
+}
+
+.price span {
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.btn-select {
+    display: block;
+    text-align: center;
+    background-color: #d1f3ff;
+    color: #003d79;
+    padding: 12px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-select.active {
+    background-color: #00bfff;
+    color: white;
+}
+
+/* --- Footer (Sama dengan Home Page) --- */
+footer {
+    background-color: #003d79;
+    color: white;
+    padding: 50px 10%;
+    margin-top: 80px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-info, .footer-contact {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-contact {
+    text-align: right;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.social-icons a {
+    color: white;
+    border: 1px solid white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.address p {
+    font-size: 0.8rem;
+    color: #cbdcf0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .package-grid {
+        flex-direction: column;
+    }
+    .featured {
+        transform: scale(1);
+    }
+    .footer-contact {
+        text-align: left;
+    }
+    .social-icons {
+        justify-content: flex-start;
+    }
+}
+.logo a {
+    text-decoration: none;
+    color: white; /* Mengikuti warna logo sebelumnya */
+    transition: 0.3s;
+}
+
+.logo a:hover {
+    opacity: 0.8; /* Efek sedikit pudar saat kursor di atasnya */
+}

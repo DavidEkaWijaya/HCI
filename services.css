@@ -1,0 +1,202 @@
+/* --- CSS Dasar & Navbar (Sama dengan Home Page) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fbff;
+}
+
+header {
+    background-color: #003d79;
+    padding: 15px 10%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #cbdcf0;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.nav-links a.active {
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-login {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-register {
+    border: 2px solid white;
+    color: white;
+    padding: 6px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* --- Service Header --- */
+.service-header {
+    background-color: #003049; /* Biru gelap sesuai gambar */
+    padding: 60px 0;
+    text-align: center;
+}
+
+.service-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* --- Table Section --- */
+.price-table-section {
+    padding: 60px 10%;
+    display: flex;
+    justify-content: center;
+}
+
+.table-container {
+    width: 100%;
+    max-width: 1000px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    border: 1px solid #003d79;
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.price-table thead th {
+    background-color: #004d80;
+    color: white;
+    padding: 15px;
+    font-size: 1rem;
+    border: 1px solid white;
+}
+
+.price-table tbody td {
+    padding: 12px;
+    border: 1px solid #003d79;
+    color: #003d79;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Membuat baris belang-belang agar mudah dibaca */
+.price-table tbody tr:nth-child(even) {
+    background-color: #f2f9ff;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #003d79;
+    color: white;
+    padding: 50px 10%;
+    margin-top: 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-info, .footer-contact {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-contact {
+    text-align: right;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.social-icons a {
+    color: white;
+    border: 1px solid white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.address p {
+    font-size: 0.8rem;
+    color: #cbdcf0;
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .price-table-section {
+        padding: 40px 5%;
+    }
+    .price-table thead th, .price-table tbody td {
+        padding: 10px 5px;
+        font-size: 0.8rem;
+    }
+    .footer-contact {
+        text-align: left;
+    }
+    .social-icons {
+        justify-content: flex-start;
+    }
+}
+
+/* CSS untuk Logo agar bisa diklik */
+.logo a {
+    text-decoration: none;
+    color: white; /* Mengikuti warna logo sebelumnya */
+    transition: 0.3s;
+}
+
+.logo a:hover {
+    opacity: 0.8; /* Efek sedikit pudar saat kursor di atasnya */
+}

@@ -1,0 +1,236 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fbff;
+    color: #333;
+}
+
+/* Navbar */
+header {
+    background-color: #003d79;
+    padding: 15px 10%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.logo a {
+    text-decoration: none;
+    color: white; /* Mengikuti warna logo sebelumnya */
+    transition: 0.3s;
+}
+
+.logo a:hover {
+    opacity: 0.8; /* Efek sedikit pudar saat kursor di atasnya */
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #cbdcf0;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.nav-links a.active {
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-login {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-register {
+    border: 2px solid white;
+    color: white;
+    padding: 6px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    min-height: 70vh;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: #003d79;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.hero-content h1::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 4px;
+    background-color: #003d79;
+    margin-top: 5px;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.btn-order {
+    background-color: #d1f3ff;
+    color: #003d79;
+    padding: 15px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.btn-order:hover {
+    background-color: #b5eaff;
+}
+
+/* Hero Image & Circle Design */
+.hero-image {
+    position: relative;
+}
+
+.circle-bg {
+    width: 450px;
+    height: 450px;
+    /* Pastikan ada titik koma di akhir baris background */
+    background-image: url("bebek.avif"); 
+    background-size: cover; /* Tambahkan ini agar gambar menutupi lingkaran */
+    background-position: center; /* Agar gambar bebek berada di tengah */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.circle-bg img {
+    width: 80%;
+    height: auto;
+}
+
+/* Footer */
+footer {
+    background-color: #003d79;
+    color: white;
+    padding: 50px 10%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-info {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-info h3 {
+    margin-bottom: 15px;
+}
+
+.footer-info p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #cbdcf0;
+}
+
+.copyright {
+    margin-top: 40px;
+}
+
+.footer-contact {
+    flex: 1;
+    text-align: right;
+    min-width: 250px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.2rem;
+    border: 1px solid white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.address p {
+    font-size: 0.8rem;
+    color: #cbdcf0;
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    .circle-bg {
+        width: 300px;
+        height: 300px;
+        margin-top: 40px;
+    }
+    .footer-contact {
+        text-align: left;
+    }
+    .social-icons {
+        justify-content: flex-start;
+    }
+}
